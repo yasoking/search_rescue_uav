@@ -1,0 +1,45 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# SOLIDWORKS temporary and backup files
+~$*
+*.bak
+*.tmp
+*.swp
+*.swar
+
+# Simulation temporary files
+*.log
+*.cache
+*.lock
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+*.key
+*.pem
+
+# Temporary directories
+temp/
+tmp/
+backup/
+backups/
+
+# Build outputs
+build/
+dist/
